@@ -13,7 +13,7 @@ python -m venv venv
 venv\Scripts\activate  # Windows
 
 ### 3. Install dependencies
-pip install django requests
+pip install django requests python-dotenv
 
 ### 4. Get a free API key
 - Go to https://openrouter.ai
@@ -22,8 +22,8 @@ pip install django requests
 - Create a new API key and copy it
 
 ### 5. Add your API key
-- Copy `.env.example` to `.env`
-- Add your real key:
+- Create a `.env` file in the project root
+- Add your key:
   OPENROUTER_API_KEY=your-openrouter-key-here
 
 ### 6. Run migrations
@@ -51,4 +51,4 @@ http://127.0.0.1:8000
 - The app uses a free AI model from OpenRouter
 - Free tier has rate limits so wait a few seconds between messages
 - No login required, just open and chat!
-- Keep `.env` private and never commit real API keys to GitHub
+- Never commit your `.env` file or real API keys to GitHub
