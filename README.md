@@ -22,10 +22,9 @@ pip install django requests
 - Create a new API key and copy it
 
 ### 5. Add your API key
-- Open `chat/views.py`
-- Find this line:
-  API_KEY = "your-openrouter-key-here"
-- Replace with your actual key
+- Copy `.env.example` to `.env`
+- Add your real key:
+  OPENROUTER_API_KEY=your-openrouter-key-here
 
 ### 6. Run migrations
 python manage.py migrate
@@ -52,3 +51,4 @@ http://127.0.0.1:8000
 - The app uses a free AI model from OpenRouter
 - Free tier has rate limits so wait a few seconds between messages
 - No login required, just open and chat!
+- Keep `.env` private and never commit real API keys to GitHub
